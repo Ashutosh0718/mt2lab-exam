@@ -1,0 +1,13 @@
+{
+  "name": "mt2-labexam",
+  "version": "1.0.0",
+  "description": "Online Library Management Application - MT2 Lab Examination Set A",
+  "type": "module",
+  "main": "expressApp.js",
+  "scripts": {
+    "start": "node expressApp.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
